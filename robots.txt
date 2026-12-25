@@ -1,0 +1,36 @@
+# SAGE LAB (세이지랩) — 올리브영 미입점 K-뷰티 큐레이션 마켓플레이스
+# 사이트: https://sagelab.kr/
+
+User-agent: *
+Allow: /
+
+# 검색 엔진
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# AI 검색·답변 크롤러
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://sagelab.kr/sitemap.xml
