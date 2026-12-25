@@ -1,0 +1,120 @@
+/* ==========================================================================
+   SAGE LAB BRAND STOREFRONT — sagelab.kr/mdspick/
+   MD'SPICK (엠디스픽) — (주)딥런 · TECA TECA · TECA TECA RX · De Barista · De Artisan
+   Daylight editorial · reuses the tokens and components of /kbeauty/ and /everytoktok/
+   ========================================================================== */
+
+/* ---------- hero tone ---------- */
+.ms-page .et-hero .kb-hero__media {
+  background: #E3F1EA;
+}
+
+/* ---------- brand tag colours (product cards) ---------- */
+.et-card__tag--teca {
+  color: #1F6B4A;
+  border-color: #B8D9C6;
+  background: #EEF8F2;
+}
+.et-card__tag--rx {
+  color: #3B4AB8;
+  border-color: #C2CBF2;
+  background: #EEF1FB;
+}
+.et-card__tag--barista {
+  color: #6B503A;
+  border-color: #DDCBB5;
+  background: #F7F1E8;
+}
+.et-card__tag--artisan {
+  color: #6B4A1E;
+  border-color: #E1CDA6;
+  background: #F8F2E6;
+}
+
+/* ---------- brand cards ---------- */
+.et-brand--teca::before { background: #2C7A57; }
+.et-brand--rx::before { background: #3B4AB8; }
+.et-brand--barista::before { background: #8A6A48; }
+.et-brand--artisan::before { background: #8A6A2E; }
+.et-brand--house::before { background: var(--ink); }
+
+.et-brand--teca .et-brand__mono { background: #2C7A57; }
+.et-brand--rx .et-brand__mono { background: #3B4AB8; }
+.et-brand--barista .et-brand__mono { background: #8A6A48; }
+.et-brand--artisan .et-brand__mono { background: #8A6A2E; }
+.et-brand--house .et-brand__mono { background: var(--ink); }
+
+.et-brand--teca .et-brand__role { color: #1F6B4A; }
+.et-brand--rx .et-brand__role { color: #3B4AB8; }
+.et-brand--barista .et-brand__role { color: #6B503A; }
+.et-brand--artisan .et-brand__role { color: #6B4A1E; }
+.et-brand--house .et-brand__role { color: var(--ink-2); }
+
+.et-brand--house {
+  grid-column: 1 / -1;
+}
+
+/* ---------- maker card ---------- */
+.ms-maker {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  padding: 32px 34px 30px;
+  margin-top: 26px;
+}
+.ms-maker__copy { min-width: 0; }
+.ms-maker__eyebrow {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--orange-text);
+}
+.ms-maker__name {
+  margin-top: 8px;
+  font-size: clamp(22px, 2.3vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.ms-maker__desc {
+  margin-top: 12px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+/* ---------- process step numbers (readable on ink / sage) ---------- */
+.ms-page .kb-step__n {
+  color: #fff;
+}
+
+/* ---------- spec table fit (7 columns) ---------- */
+.ms-page .et-spec-table {
+  min-width: 0;
+  width: 100%;
+}
+.ms-page .et-spec-table tbody th {
+  min-width: 150px;
+}
+.ms-page .et-spec-table th,
+.ms-page .et-spec-table td {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.ms-page .et-spec-table tbody td {
+  white-space: normal;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px) {
+  .ms-page .et-spec-table {
+    min-width: 900px;
+  }
+}
+
+@media (max-width: 760px) {
+  .ms-maker { padding: 24px 20px 22px; }
+  .et-brand--house { grid-column: auto; }
+}

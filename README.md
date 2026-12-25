@@ -18,16 +18,17 @@
 
 | 경로 | 설명 |
 | --- | --- |
-| `index.html` | 세이지랩 메인 — 히어로, K-뷰티 수출 지표, 큐레이션 기준 4(+검증 5), 포지셔닝, 6대 카테고리, 브랜드 스토어프론트 2곳, 해외 바이어·역직구·브랜드 안내, 글로벌 네트워크 요약, 5단계 안전 거래, 수출 인사이트 3편, FAQ 5, 듀얼 문의 폼 (KO/EN 전환) |
+| `index.html` | 세이지랩 메인 — 히어로, K-뷰티 수출 지표, 큐레이션 기준 4(+검증 5), 포지셔닝, 6대 카테고리, 브랜드 스토어프론트 3곳, 해외 바이어·역직구·브랜드 안내, 글로벌 네트워크 요약, 5단계 안전 거래, 수출 인사이트 3편, FAQ 5, 듀얼 문의 폼 (KO/EN 전환) |
 | `kbeauty/index.html` | K-뷰티 도매 카탈로그 — 시장 인사이트(식약처 수출 통계·6대 카테고리 수요), 큐레이션 트랙 2, 글로벌 바이어·총판 네트워크(팩트 카드 4 + 27개국 세계 지도), 12종 쇼룸(카테고리 필터·샘플 문의), 스토어프론트 2곳, 5단계 거래·거래 조건, FAQ 5, 듀얼 문의 폼 (KO/EN 전환) |
 | `everytoktok/index.html` | 에브리톡톡 × 아토리셋((주)드림인) 브랜드 스토어프론트 — SKU 3종·카톤 스펙·MOQ 500개·결제 후 7일·FOB Korea. EN 기본 / KO 전환(`?lang=ko`), RFQ 폼 |
 | `dearyoucosmetic/index.html` | 디얼유코스메틱((주)디얼유코스메틱) 브랜드 스토어프론트 — 투포라·루미네라·힐리스 엑소우라 5개 SKU. Price: Upon RFQ. EN 기본 / KO 전환(`?lang=ko`), RFQ 폼 |
+| `mdspick/index.html` | 엠디스픽((주)딥런 · MD’SPICK) 브랜드 스토어프론트 — 테카테카·테카테카 RX·드 바리스타·드 아티장 12개 SKU. Price: Upon RFQ · FOB Korea / EXW. EN 기본 / KO 전환(`?lang=ko`), RFQ 폼 |
 | `blog/index.html` | K-뷰티 수출 인사이트 목록 — K-뷰티 글 8편 (오더메이트에서 이관) |
 | `blog/<slug>/index.html` | K-뷰티 수출 인사이트 8편 — canonical·내부 링크·구조화 데이터를 sagelab.kr 기준으로 변경 |
 | `privacy/index.html` | 개인정보처리방침 (해외 바이어·역직구 문의 · 브랜드 입점 신청 기준) |
 | `assets/css/sagelab.css` | 세이지랩 테마(토큰 오버라이드 + 메인 신규 섹션) |
 | `assets/js/kbeauty.js` | KO/EN 전환, 쇼룸 필터, 샘플 문의, 듀얼 폼 제출 (site key `sagelab`) |
-| `assets/js/everytoktok.js` · `dearyoucosmetic.js` | 스토어프론트 EN/KO 전환·갤러리·RFQ 폼 (site key `sagelab`) |
+| `assets/js/everytoktok.js` · `dearyoucosmetic.js` · `mdspick.js` | 스토어프론트 EN/KO 전환·갤러리·RFQ 폼 (site key `sagelab`) |
 | `assets/js/intake.js` | 공용 Google Apps Script 접수 웹앱(`homepage-intake`) 전송 헬퍼 |
 | `assets/js/network-map.js` · `assets/data/global-network.json` · `assets/vendor/leaflet/` · `assets/img/flags/` | 27개국 506곳 글로벌 바이어·총판 DB 세계 지도 (공개 출처 집계·개인정보 비공개) |
 | `assets/img/sagelab-hero.jpg/.webp` | 메인 히어로 — 자연광 아래 오크 선반·세이지 잎·빈 큐레이션 카드 (자체 제작 이미지) |
@@ -51,7 +52,7 @@
 - `form`:
   - `세이지랩 해외 바이어 도매 문의` (index·kbeauty `#buyerForm`) — 회사명·담당자명·업무 이메일·국가/타깃 시장·채널 유형(역직구·개인 구매 포함)·관심 카테고리·관심 패키지·수량·희망 단가·상세·동의
   - `세이지랩 브랜드 입점 신청` (index·kbeauty `#brandForm`) — 회사명·브랜드명·담당자·이메일·희망 트랙(Track 1 미입점 인디·중소 / Track 2 CGMP·ISO22716 제조사·OEM/ODM)·주력 카테고리·인증·수출 실적·공식 URL·희망 FOB 할인율·MOQ·소개·해외 판매·이미지 사용 동의
-  - `에브리톡톡 브랜드 도매 문의 (RFQ)` · `디얼유코스메틱 브랜드 도매 문의 (RFQ)` (각 스토어프론트 `#rfqForm`)
+  - `에브리톡톡 브랜드 도매 문의 (RFQ)` · `디얼유코스메틱 브랜드 도매 문의 (RFQ)` · `MD’SPICK 브랜드 도매 문의 (RFQ)` (각 스토어프론트 `#rfqForm`)
 - 저장처: 구글 시트 `홈페이지_통합_접수_DB` (오더메이트 등 다른 사이트와 같은 시트·웹앱)
 - 제출 즉시 접수번호(`SL-2026-0001` 형식)를 발급해 응답 `wait`로 돌려주고, 신청자 확인 메일을 발송합니다.
 - 확인 메일 문구·관리자 알림은 Apps Script `SITES.sagelab` 설정을 따릅니다.

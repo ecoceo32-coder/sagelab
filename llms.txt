@@ -53,6 +53,7 @@
 - K-뷰티 도매 카탈로그: https://sagelab.kr/kbeauty/ (KO) · https://sagelab.kr/kbeauty/?lang=en (EN)
 - 에브리톡톡 × 아토리셋 스토어프론트: https://sagelab.kr/everytoktok/ (EN 기본, ?lang=ko)
 - 디얼유코스메틱 스토어프론트: https://sagelab.kr/dearyoucosmetic/ (EN 기본, ?lang=ko)
+- 엠디스픽 MD’SPICK 스토어프론트: https://sagelab.kr/mdspick/ (EN 기본, ?lang=ko)
 - K-뷰티 수출 인사이트: https://sagelab.kr/blog/
 - 개인정보처리방침: https://sagelab.kr/privacy/
 
@@ -68,7 +69,7 @@
 - 해외 바이어 도매 문의 폼(#buyer-form) · 브랜드 입점 신청 폼(#brand-form)
 - 브랜드 입점 신청 간편 동의 항목: 공식 홈페이지·제품 페이지(스토어프론트 제작 기준 URL) · 희망 FOB 공급 할인율 · [필수] 해외 판매·이미지 사용 간편 동의(비독점 · 언제든 서면 중단 가능). 접수 시 ‘미러링 동의: 예(YYYY-MM-DD)’와 ‘희망 할인율’이 함께 기록됩니다.
 
-## 브랜드 스토어프론트 2곳
+## 브랜드 스토어프론트 3곳
 
 ### EVERYTOKTOK × ATORESET — 세이지랩 브랜드 스토어프론트 (https://sagelab.kr/everytoktok/)
 - (주)드림인(Dreamin Co., Ltd.)의 데일리 두피·피부 케어 브랜드 에브리톡톡(EVERYTOKTOK) 헤어토닉 120ml·200ml, 아토리셋(ATORESET) 스킨워시 60g의 해외 B2B 전용 스토어프론트입니다. 공식 이미지·상품 정보 활용 동의 완료. 기본 English / 한국어 전환(?lang=ko).
@@ -84,6 +85,15 @@
 - SKU 5종: Tofóla Hyl Cica Cooling Airy Mist Set(50ml 세트) · Tofóla Hyl Cica Cooling Airy Mist Refill(50ml) · LUMINERA VoluCica EX Memory Cream(50ml · CICASOME 병풀 엑소좀 · 보르피린) · HEALYS EXOURA Evening Glow Cream(50ml) · HEALYS EXOURA CicaZome Ampoule(1제 동결건조 시카좀 파우더 200mg + 2제 리제너레이티브 부스터 10ml).
 - 기술: DDS · 엑소좀 전달체 · 극저온 동결건조(−80°C 3일) · SF-TDDS(뱀 이빨 모사 경피 전달 구조).
 - 문의: https://sagelab.kr/dearyoucosmetic/#inquiry (RFQ 폼) · info@sagelab.kr
+
+
+### MD’SPICK (엠디스픽) — 세이지랩 브랜드 스토어프론트 (https://sagelab.kr/mdspick/)
+- (주)딥런(DeepRun Co., Ltd., 서울 송파 · 대표 권진혁)의 멀티케어 뷰티 브랜드 엠디스픽(MD’SPICK · 공식 온라인몰 mdspick.co.kr)의 해외 B2B 전용 스토어프론트입니다. 공식 이미지·상품 정보 활용 동의(미러링 동의: 2026-12-24) 완료. 기본 English / 한국어 전환(?lang=ko).
+- 공급 조건: 단가·국내 소비자가는 공개하지 않고 RFQ(견적 요청) 후 정식 견적서(FOB Korea / EXW)로 안내합니다(Price: Upon RFQ). MOQ·리드타임·카톤 입수·CBM은 Confirmed upon RFQ.
+- SKU 12종 (4개 라인): 테카테카(TECA TECA) 4종 — 카밍 토너 패드 70매(105ml · 미백/주름 2중 기능성) · 카밍 세럼 30ml(미백/주름 2중 기능성) · 카밍 젤리 폼 클렌저 150ml(여드름성 피부 완화 기능성) · 카밍 아쿠아 선크림 50ml(SPF50+ PA++++ · 미백/주름/자외선차단 3중 기능성). 테카테카 RX 3종 — 징크 PCA 클리어 크림 30ml(미백 기능성) · 디-판테놀 리페어 크림 30ml(미백/주름 2중 기능성) · 리쥬톡스 PDRN 크림 30ml(미백/주름 2중 기능성). 드 바리스타(De Barista) 3종 — 무향 핸드크림 오리지널 50g · 무향 핸드크림 울트라 300g · 선 쉴드 자외선 차단 핸드크림 50g(미백/주름/자외선차단 3중 기능성). 드 아티장(De Artisan) 2종 — 화이트트러플 PDRN 인텐시브 바디버터 170g · 블랙캐비어 PDRN 루트 리페어 샴푸 500ml(탈모 증상 완화 기능성).
+- 그 외 하우스 브랜드: 라플랑(La Plante) · 오하나(OHANA) · 디아밀로(DIAMILLO) · 인보이드(INVOID) — RFQ로 문의 가능.
+- 유통기한: 카밍 토너 패드·카밍 세럼은 별도표기(제품 표기 기준). 카밍 젤리 폼 클렌저·카밍 아쿠아 선크림·드 바리스타 핸드크림은 제조일로부터 30개월(개봉 후 12개월), 테카테카 RX 크림·드 아티장 바디버터와 샴푸는 제조일로부터 36개월(개봉 후 12개월).
+- 문의: https://sagelab.kr/mdspick/#inquiry (RFQ 폼) · info@sagelab.kr
 
 ## K-뷰티 수출 인사이트 (블로그) — 8편
 - 목록: https://sagelab.kr/blog/
