@@ -33,9 +33,15 @@
   </url>
   <url>
     <loc>https://sagelab.kr/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sagelab.kr/blog/2026-sagelab-big-picture-vision-roadmap/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sagelab.kr/blog/2026-global-hair-care-export-guide/</loc>

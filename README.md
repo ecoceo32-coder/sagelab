@@ -23,8 +23,8 @@
 | `everytoktok/index.html` | 에브리톡톡 × 아토리셋((주)드림인) 브랜드 스토어프론트 — SKU 3종·카톤 스펙·MOQ 500개·결제 후 7일·FOB Korea. EN 기본 / KO 전환(`?lang=ko`), RFQ 폼 |
 | `dearyoucosmetic/index.html` | 디얼유코스메틱((주)디얼유코스메틱) 브랜드 스토어프론트 — 투포라·루미네라·힐리스 엑소우라 5개 SKU. Price: Upon RFQ. EN 기본 / KO 전환(`?lang=ko`), RFQ 폼 |
 | `mdspick/index.html` | 엠디스픽((주)딥런 · MD’SPICK) 브랜드 스토어프론트 — 테카테카·테카테카 RX·드 바리스타·드 아티장 12개 SKU. Price: Upon RFQ · FOB Korea / EXW. EN 기본 / KO 전환(`?lang=ko`), RFQ 폼 |
-| `blog/index.html` | K-뷰티 수출 인사이트 목록 — K-뷰티 글 8편 (오더메이트에서 이관) |
-| `blog/<slug>/index.html` | K-뷰티 수출 인사이트 8편 — canonical·내부 링크·구조화 데이터를 sagelab.kr 기준으로 변경 |
+| `blog/index.html` | K-뷰티 수출 인사이트 목록 — K-뷰티 글 9편 (이관 8편 + 세이지랩 비전 글 1편) |
+| `blog/<slug>/index.html` | K-뷰티 수출 인사이트 9편 — canonical·내부 링크·구조화 데이터를 sagelab.kr 기준으로 변경 (`2026-sagelab-big-picture-vision-roadmap` = 세이지랩 큰 그림·양방향 레퍼럴 비전 글) |
 | `privacy/index.html` | 개인정보처리방침 (해외 바이어·역직구 문의 · 브랜드 입점 신청 기준) |
 | `assets/css/sagelab.css` | 세이지랩 테마(토큰 오버라이드 + 메인 신규 섹션) |
 | `assets/js/kbeauty.js` | KO/EN 전환, 쇼룸 필터, 샘플 문의, 듀얼 폼 제출 (site key `sagelab`) |
@@ -33,6 +33,7 @@
 | `assets/js/network-map.js` · `assets/data/global-network.json` · `assets/vendor/leaflet/` · `assets/img/flags/` | 27개국 506곳 글로벌 바이어·총판 DB 세계 지도 (공개 출처 집계·개인정보 비공개) |
 | `assets/img/sagelab-hero.jpg/.webp` | 메인 히어로 — 자연광 아래 오크 선반·세이지 잎·빈 큐레이션 카드 (자체 제작 이미지) |
 | `assets/img/og-sagelab.png` | Open Graph 대표 이미지 (1200×630) |
+| `assets/img/blog/sagelab-vision-hero.jpg` · `sagelab-vision-og.jpg` | 세이지랩 큰 그림(비전) 블로그 대표 이미지 (1280×800) · OG 이미지 (1200×630) |
 | `robots.txt`, `sitemap.xml`, `llms.txt`, `CNAME` | 검색·AI 크롤러 안내, 사이트맵, 도메인 |
 
 ## 이관 내역 (오더메이트 → 세이지랩, 2026-12-25)
@@ -72,7 +73,7 @@
 ## 검색 (SEO · GEO)
 
 - 모든 페이지에 title·description·canonical·hreflang(ko/en/x-default)·Open Graph·Twitter 카드·JSON-LD(Organization/WebSite/WebPage/Service/ItemList/FAQPage/BreadcrumbList/Article/Blog) 포함.
-- `robots.txt`(Googlebot·Yeti·Bingbot·Daumoa·AI 크롤러 허용), `sitemap.xml`(14 URL), `llms.txt`(사이트·페이지·스토어프론트·블로그 8편 요약).
+- `robots.txt`(Googlebot·Yeti·Bingbot·Daumoa·AI 크롤러 허용), `sitemap.xml`(16 URL), `llms.txt`(사이트·페이지·스토어프론트·블로그 9편 요약).
 - 페이지별 KO/EN 전환: 메인·kbeauty·블로그는 KO 기본(`?lang=en` 토글), 스토어프론트는 EN 기본(`?lang=ko`).
 
 ## 금지 규칙 (유지)

@@ -644,3 +644,121 @@ body {
     height: 38px;
   }
 }
+
+/* ---------- vision article: two-way referral callout (sage × gold) ---------- */
+.article-body .editorial-figure {
+  margin-top: 26px;
+}
+.ref-callout {
+  margin-top: 24px;
+  padding: 28px 28px 24px;
+  border: 2px solid #C9A24B;
+  border-left: 6px solid var(--sage);
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #FBF7EA 0%, #F1F5EC 100%);
+  box-shadow: 0 4px 18px rgba(31, 51, 41, 0.07);
+}
+.ref-callout__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #8A6A1E;
+}
+.ref-callout__eyebrow::before {
+  content: "";
+  width: 18px;
+  height: 2px;
+  background: #C9A24B;
+  flex: 0 0 auto;
+}
+.ref-callout__t {
+  margin-top: 10px;
+  font-size: clamp(20px, 2.1vw, 24px);
+  font-weight: 800;
+  line-height: 1.42;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.ref-callout__lead {
+  margin-top: 12px;
+  font-size: 15.5px;
+  line-height: 1.8;
+  color: var(--text);
+}
+.ref-callout__actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.article-body a.ref-callout__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 22px;
+  border-radius: 8px;
+  background: var(--sage-deep);
+  border: 1px solid var(--sage-deep);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.article-body a.ref-callout__btn:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.article-body a.ref-callout__btn--gold {
+  background: #C9A24B;
+  border-color: #C9A24B;
+  color: #1F3329;
+}
+.article-body a.ref-callout__btn--gold:hover {
+  background: #B58F3A;
+  border-color: #B58F3A;
+  color: #1F3329;
+}
+.ref-callout__note {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.ref-callout__note a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* referral CTA banner accent */
+.cta-banner--ref {
+  border: 2px solid #C9A24B;
+}
+.cta-banner--ref .btn--gold {
+  background: #C9A24B;
+  border-color: #C9A24B;
+  color: #1F3329;
+}
+.cta-banner--ref .btn--gold:hover {
+  background: #B58F3A;
+  border-color: #B58F3A;
+  color: #1F3329;
+}
+
+@media (max-width: 560px) {
+  .ref-callout {
+    padding: 22px 18px 20px;
+  }
+  .ref-callout__actions {
+    flex-direction: column;
+  }
+  .article-body a.ref-callout__btn {
+    width: 100%;
+  }
+}
