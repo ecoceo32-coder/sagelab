@@ -26,8 +26,11 @@
 | `blog/index.html` | K-뷰티 수출 인사이트 목록 — K-뷰티 글 9편 (이관 8편 + 세이지랩 비전 글 1편) |
 | `blog/<slug>/index.html` | K-뷰티 수출 인사이트 9편 — canonical·내부 링크·구조화 데이터를 sagelab.kr 기준으로 변경 (`2026-sagelab-big-picture-vision-roadmap` = 세이지랩 큰 그림·양방향 레퍼럴 비전 글) |
 | `privacy/index.html` | 개인정보처리방침 (해외 바이어·역직구 문의 · 브랜드 입점 신청 기준) |
+| `partner/index.html` | 레퍼럴 파트너 — ① 안내 3줄 → ② `#partnerForm` 신청 → ③ 제출 즉시 접수번호 기반 파트너 코드(`SL-...`)와 전용 링크 2종(`?ref=<CODE>#brand-form` · `?ref=<CODE>#buyer-form`) 복사 버튼 발급 (KO/EN) |
 | `assets/css/sagelab.css` | 세이지랩 테마(토큰 오버라이드 + 메인 신규 섹션) |
-| `assets/js/kbeauty.js` | KO/EN 전환, 쇼룸 필터, 샘플 문의, 듀얼 폼 제출 (site key `sagelab`) |
+| `assets/js/kbeauty.js` | KO/EN 전환, 쇼룸 필터, 샘플 문의, 듀얼 폼 제출 (site key `sagelab`) · `?ref=` 귀속은 공용 `referral.js` 에 위임 |
+| `assets/js/referral.js` | 전 페이지 공용 `?ref=<CODE>` 자동 귀속 — 30일 보관(첫 코드 우선) · 모든 `form.apply-form`/`form[data-form-name]` 에 `referral_code`(숨김) 자동 주입·전송 |
+| `assets/js/partner.js` · `partner-auth.js` | `/partner/` 파트너 신청 폼·접수번호 기반 코드 발급·전용 링크 2종·복사 버튼, 그리고 Google·Kakao 간편 로그인 2단계용 OAuth 어댑터(`SageLabPartnerAuth`, 현재 `enabled=false`) |
 | `assets/js/everytoktok.js` · `dearyoucosmetic.js` · `mdspick.js` | 스토어프론트 EN/KO 전환·갤러리·RFQ 폼 (site key `sagelab`) |
 | `assets/js/intake.js` | 공용 Google Apps Script 접수 웹앱(`homepage-intake`) 전송 헬퍼 |
 | `assets/js/network-map.js` · `assets/data/global-network.json` · `assets/vendor/leaflet/` · `assets/img/flags/` | 27개국 506곳 글로벌 바이어·총판 DB 세계 지도 (공개 출처 집계·개인정보 비공개) |
@@ -54,11 +57,12 @@
   - `세이지랩 해외 바이어 도매 문의` (index·kbeauty `#buyerForm`) — 회사명·담당자명·업무 이메일·국가/타깃 시장·채널 유형(역직구·개인 구매 포함)·관심 카테고리·관심 패키지·수량·희망 단가·상세·동의
   - `세이지랩 브랜드 입점 신청` (index·kbeauty `#brandForm`) — 회사명·브랜드명·담당자·이메일·희망 트랙(Track 1 미입점 인디·중소 / Track 2 CGMP·ISO22716 제조사·OEM/ODM)·주력 카테고리·인증·수출 실적·공식 URL·희망 FOB 할인율·MOQ·소개·해외 판매·이미지 사용 동의
   - `에브리톡톡 브랜드 도매 문의 (RFQ)` · `디얼유코스메틱 브랜드 도매 문의 (RFQ)` · `MD’SPICK 브랜드 도매 문의 (RFQ)` (각 스토어프론트 `#rfqForm`)
+  - `세이지랩 레퍼럴 파트너 신청` (`partner/` `#partnerForm`) — 담당자명·업무 이메일·소개 대상(공급 브랜드·제조사 / 해외 바이어·판매처 / 둘 다)·소개 채널·메모·개인정보 동의. 접수 즉시 접수번호(`wait`)의 숫자로 파트너 코드 `SL-<숫자>` 를 만들어 화면에 표시하고, 이 브라우저에 기록(`localStorage sl_partner_v1`)을 남긴다.
 - 저장처: 구글 시트 `홈페이지_통합_접수_DB` (오더메이트 등 다른 사이트와 같은 시트·웹앱)
 - 제출 즉시 접수번호(`SL-2026-0001` 형식)를 발급해 응답 `wait`로 돌려주고, 신청자 확인 메일을 발송합니다.
 - 확인 메일 문구·관리자 알림은 Apps Script `SITES.sagelab` 설정을 따릅니다.
 - 폼 제출이 어려우면 `info@sagelab.kr`로 문의하도록 안내합니다.
-- 추천인 코드 추적: `?ref=s_코드` / `?ref=b_코드` (로컬 저장 90일, 폼에 `추천인 코드` 자동 포함) — 오더메이트 레퍼럴 페이지는 이관하지 않았으므로 링크가 없으면 동작하지 않습니다.
+- 추천인 코드 자동 귀속(2026-12-27): `assets/js/referral.js` 가 전 페이지에서 `?ref=<CODE>` 를 읽어 `localStorage sl_ref_code_v1` 에 **30일** 보관한다(이미 유효한 코드가 있으면 첫 코드 유지). 메인·kbeauty·스토어프론트 3곳의 모든 신청 폼(`#buyerForm`·`#brandForm`·`#rfqForm`)과 `/partner/` 폼은 숨김 `input[name="referral_code"]`(`data-label="추천인 코드"`)로 자동 전송하며, 화면에는 추천인 입력칸·배지를 보여 주지 않는다. 파트너 전용 링크: `https://sagelab.kr/?ref=<CODE>#brand-form` · `https://sagelab.kr/?ref=<CODE>#buyer-form`.
 
 ## 도메인 연결 (sagelab.kr)
 

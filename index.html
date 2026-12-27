@@ -159,6 +159,7 @@
       <a href="#storefronts" data-ko="브랜드 스토어" data-en="Brand Stores">브랜드 스토어</a>
       <a href="#buyers" data-ko="해외 바이어·역직구" data-en="Buyers &amp; D2C">해외 바이어·역직구</a>
       <a href="blog/" data-ko="수출 인사이트" data-en="Insights">수출 인사이트</a>
+      <a href="partner/" data-ko="파트너" data-en="Partners">파트너</a>
       <a href="#contact" data-ko="입점·문의" data-en="Apply &amp; Inquiry">입점·문의</a>
     </nav>
     <div class="header__actions">
@@ -681,14 +682,7 @@
             <form class="apply-form" id="buyerForm" data-form-name="세이지랩 해외 바이어 도매 문의" novalidate>
               <h3 class="apply-card__title field--full" data-ko="해외 바이어·역직구 문의서" data-en="Buyer &amp; Cross-border Inquiry Form">해외 바이어·역직구 문의서</h3>
               <p class="apply-card__note field--full"><span class="req" aria-hidden="true">*</span> <span data-ko="필수 항목 · 입력하신 내용은 매칭·견적·안내 목적으로만 사용합니다." data-en="Required fields · Your details are used only for matching, quotation and follow-up.">필수 항목 · 입력하신 내용은 매칭·견적·안내 목적으로만 사용합니다.</span></p>
-              <div class="field field--full kb-ref-badge" data-ref-badge hidden>
-                <p class="kb-ref-badge__line">
-                  <span class="kb-ref-badge__lbl" data-ko="추천인 코드" data-en="Referral code">추천인 코드</span>
-                  <strong class="kb-ref-badge__code" data-ref-code></strong>
-                  <span class="kb-ref-badge__note" data-ko="소개해 주신 파트너에게 이 문의가 자동으로 기록됩니다." data-en="This inquiry is automatically credited to the referring partner.">소개해 주신 파트너에게 이 문의가 자동으로 기록됩니다.</span>
-                </p>
-                <input type="text" id="f-kb-ref" name="referral_code" class="kb-visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true" data-label="추천인 코드" value="">
-              </div>
+              <input type="text" id="f-kb-ref" name="referral_code" class="kb-visually-hidden sl-ref-field" tabindex="-1" autocomplete="off" aria-hidden="true" data-label="추천인 코드" value="">
 
               <div class="field">
                 <label for="f-kb-company"><span data-ko="회사명" data-en="Company">회사명</span> <span class="req" aria-hidden="true">*</span></label>
@@ -789,14 +783,7 @@
             <form class="apply-form" id="brandForm" data-form-name="세이지랩 브랜드 입점 신청" novalidate>
               <h3 class="apply-card__title field--full" data-ko="브랜드 입점 신청서" data-en="Brand Application">브랜드 입점 신청서</h3>
               <p class="apply-card__note field--full"><span class="req" aria-hidden="true">*</span> <span data-ko="필수 항목 · 입력하신 내용은 입점 검토·매칭 목적으로만 사용합니다." data-en="Required fields · Your details are used only for onboarding review and matching.">필수 항목 · 입력하신 내용은 입점 검토·매칭 목적으로만 사용합니다.</span></p>
-              <div class="field field--full kb-ref-badge" data-ref-badge hidden>
-                <p class="kb-ref-badge__line">
-                  <span class="kb-ref-badge__lbl" data-ko="추천인 코드" data-en="Referral code">추천인 코드</span>
-                  <strong class="kb-ref-badge__code" data-ref-code></strong>
-                  <span class="kb-ref-badge__note" data-ko="소개해 주신 파트너에게 이 신청이 자동으로 기록됩니다." data-en="This application is automatically credited to the referring partner.">소개해 주신 파트너에게 이 신청이 자동으로 기록됩니다.</span>
-                </p>
-                <input type="text" id="f-kb-b-ref" name="referral_code" class="kb-visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true" data-label="추천인 코드" value="">
-              </div>
+              <input type="text" id="f-kb-b-ref" name="referral_code" class="kb-visually-hidden sl-ref-field" tabindex="-1" autocomplete="off" aria-hidden="true" data-label="추천인 코드" value="">
 
               <div class="field">
                 <label for="f-kb-b-company"><span data-ko="회사명" data-en="Company">회사명</span> <span class="req" aria-hidden="true">*</span></label>
@@ -947,6 +934,7 @@
 </footer>
 
 <script src="assets/js/intake.js"></script>
+<script src="assets/js/referral.js"></script>
 <script src="assets/js/site.js"></script>
 <script src="assets/js/kbeauty.js"></script>
 </body>

@@ -762,3 +762,212 @@ body {
     width: 100%;
   }
 }
+
+/* ==========================================================================
+   /partner/ — 레퍼럴 파트너 (① 안내 3줄 → ② 신청 폼 → ③ 전용 링크 2종)
+   ========================================================================== */
+.pt-top {
+  padding: 54px 0 10px;
+}
+.pt-top__inner {
+  max-width: 760px;
+  margin-inline: auto;
+  text-align: center;
+}
+.pt-top h1 {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 4.4vw, 42px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.pt-guide {
+  margin: 22px auto 0;
+  display: grid;
+  gap: 10px;
+  text-align: left;
+}
+.pt-guide li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 16px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.pt-guide__n {
+  flex: 0 0 auto;
+  padding-top: 2px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--orange-text);
+}
+.pt-apply {
+  padding: 24px 0 72px;
+  scroll-margin-top: 100px;
+}
+.pt-wrap {
+  max-width: 720px;
+  margin-inline: auto;
+}
+.pt-wrap .apply-card {
+  padding: 30px 32px 26px;
+}
+.pt-form-title {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.pt-success[hidden],
+.apply-form[hidden] {
+  display: none !important;
+}
+.pt-code {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.pt-code__lbl {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.pt-code strong {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: clamp(28px, 4.4vw, 38px);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.pt-receipt {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.pt-links {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+  text-align: left;
+}
+.pt-link {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.pt-link__lbl {
+  margin-bottom: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.pt-link__row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+.pt-link__url {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: var(--text);
+}
+.pt-link__url:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px rgba(31, 51, 41, 0.1);
+}
+.pt-copy {
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+.pt-copy-status {
+  min-height: 20px;
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--orange-text);
+}
+.pt-copy-status.is-error {
+  color: #B42318;
+}
+.pt-success__note {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.pt-success .btn {
+  margin-top: 16px;
+}
+.pt-auth {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 8px;
+}
+.pt-auth[hidden] {
+  display: none !important;
+}
+.pt-auth-btn {
+  height: 46px;
+  padding: 0 16px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+.pt-auth-btn--google {
+  border-color: #DADCE0;
+  color: #1F1F1F;
+}
+.pt-auth-btn--kakao {
+  background: #FEE500;
+  border-color: #FEE500;
+  color: #191600;
+}
+
+@media (max-width: 560px) {
+  .pt-top {
+    padding: 36px 0 6px;
+  }
+  .pt-guide li {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+  .pt-apply {
+    padding: 18px 0 56px;
+  }
+  .pt-wrap .apply-card {
+    padding: 22px 16px 20px;
+  }
+  .pt-link__row {
+    flex-direction: column;
+  }
+  .pt-copy {
+    width: 100%;
+  }
+}

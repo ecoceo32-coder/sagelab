@@ -55,11 +55,14 @@
 - 디얼유코스메틱 스토어프론트: https://sagelab.kr/dearyoucosmetic/ (EN 기본, ?lang=ko)
 - 엠디스픽 MD’SPICK 스토어프론트: https://sagelab.kr/mdspick/ (EN 기본, ?lang=ko)
 - K-뷰티 수출 인사이트: https://sagelab.kr/blog/
+- 레퍼럴 파트너 신청: https://sagelab.kr/partner/ (신청 즉시 파트너 코드 `SL-...` 와 `?ref=` 링크 2종 발급)
 - 개인정보처리방침: https://sagelab.kr/privacy/
 
 ## 신청 · 문의 폼
 - 해외 바이어·역직구 문의: https://sagelab.kr/#buyer-form · https://sagelab.kr/kbeauty/#buyer-form
 - 브랜드 입점 신청: https://sagelab.kr/#brand-form · https://sagelab.kr/kbeauty/#brand-form
+- 레퍼럴 파트너 신청: https://sagelab.kr/partner/#partner-form — 제출 즉시 접수번호 기반 파트너 코드(`SL-...`)와 전용 링크 2종(`https://sagelab.kr/?ref=<CODE>#brand-form` · `https://sagelab.kr/?ref=<CODE>#buyer-form`)이 발급됩니다.
+- 추천 코드 자동 귀속: `?ref=<CODE>` 로 들어오면 어떤 페이지에서든 30일간 코드가 보관되어 모든 신청 폼에 `추천인 코드` 로 자동 전송됩니다.
 - 폼 접수는 공용 Google Apps Script(`homepage-intake`)의 `sagelab` 사이트 키로 전송되며, 접수 즉시 접수번호(SL-2026-XXXX)가 발급됩니다.
 - 이메일 문의: info@sagelab.kr
 

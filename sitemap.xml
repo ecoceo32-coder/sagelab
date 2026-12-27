@@ -92,6 +92,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sagelab.kr/partner/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sagelab.kr/privacy/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
