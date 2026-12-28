@@ -33,9 +33,15 @@
   </url>
   <url>
     <loc>https://sagelab.kr/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sagelab.kr/blog/2026-oliveyoung-pick-5-step-brand-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sagelab.kr/blog/2026-sagelab-partner-open-guide/</loc>
