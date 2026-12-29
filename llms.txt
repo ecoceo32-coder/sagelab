@@ -77,9 +77,10 @@
 ### EVERYTOKTOK × ATORESET — 세이지랩 브랜드 스토어프론트 (https://sagelab.kr/everytoktok/)
 - (주)드림인(Dreamin Co., Ltd.)의 데일리 두피·피부 케어 브랜드 에브리톡톡(EVERYTOKTOK) 헤어토닉 120ml·200ml, 아토리셋(ATORESET) 스킨워시 60g의 해외 B2B 전용 스토어프론트입니다. 공식 이미지·상품 정보 활용 동의 완료. 기본 English / 한국어 전환(?lang=ko).
 - 공급 조건: MOQ 500개 이상(협의 가능) · 결제 후 7일 출고 · FOB Korea · 수출 제외 국가 없음. 단가·한국 소비자가는 공개하지 않고 RFQ(견적 요청) 후 정식 FOB Korea 견적서로 안내합니다.
-- SKU 3종: EVERYTOKTOK Hair Tonic 120 ml(83개/카톤 · 527×275×275mm · 0.03985 CBM · 17 kg/카톤), EVERYTOKTOK Hair Tonic 200 ml(37개/박스 · 570×300×172mm · 0.02941 CBM · 12 kg), ATORESET Skin Wash 60 g(50개/카톤 · 570×300×172mm · 0.02941 CBM · 6 kg).
-- 효능: 헤어토닉 — 탈모 증상 완화 기능성 화장품·피지·비듬 케어·임상시험 완료·구리펩타이드-1(제품 표기). 아토리셋 스킨워시 — 피부 장벽 강화·가려움 완화·트러블 진정(제조사 제공 인체 적용 임상시험: 피부 장벽 기능 +14.32% · 피부 가려움 +50.58%).
+- SKU 3종: EVERYTOKTOK Hair Tonic 120 ml(83개/카톤 · 527×275×275mm · 0.03985 CBM · 17 kg/카톤), EVERYTOKTOK Hair Tonic 200 ml(37개/박스 · 570×300×172mm · 0.02941 CBM · 12 kg), ATORESET Skin Wash 60 g(50개/카톤 · 570×300×172mm · 0.02941 CBM · 6 kg). 헤어토닉 120ml·200ml 전량 Ver.2 · Rosemary 향으로 공급합니다.
+- 효능: 헤어토닉 — 탈모 증상 완화 기능성 화장품·피지·비듬 케어·임상시험 완료·구리펩타이드-1(제품 표기). 아토리셋 스킨워시 — 피부 장벽 강화·가려움 완화·트러블 진정(한국 임상 결과, 제조사 제공 인체 적용 임상시험: 피부 장벽 기능 +14.32% · 피부 가려움 +50.58%).
 - 유통기한: 제조일로부터 36개월. 사용기한 — EVERYTOKTOK Hair Tonic 120 ml·200 ml 2029-09-20까지, ATORESET Skin Wash 60 g 2028-01-14까지.
+- 문서: 영문 MSDS·INCI 제공 가능(검수 완료) — EVERYTOKTOK Hair Tonic (Renewal) Ver. 2.0(2026-11-06 개정) · Ato Reset Skin Wash Ver. 1.0(2025-05-03 작성). RFQ 회신·견적 시 제공.
 - 문의: https://sagelab.kr/everytoktok/#inquiry (RFQ 폼) · info@sagelab.kr
 
 ### DEARYOU COSMETIC — 세이지랩 브랜드 스토어프론트 (https://sagelab.kr/dearyoucosmetic/)
