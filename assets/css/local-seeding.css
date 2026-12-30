@@ -866,3 +866,9 @@
     gap: 12px;
   }
 }
+
+/* ---------- 초대 링크용 별칭 앵커 (#apply → 체험단 신청 폼) ---------- */
+.ls-anchor {
+  display: block;
+  scroll-margin-top: 104px;
+}
