@@ -56,15 +56,24 @@
 - 엠디스픽 MD’SPICK 스토어프론트: https://sagelab.kr/mdspick/ (EN 기본, ?lang=ko)
 - K-뷰티 수출 인사이트: https://sagelab.kr/blog/
 - 레퍼럴 파트너 신청: https://sagelab.kr/partner/ (신청 즉시 파트너 코드 `SL-...` 와 `?ref=` 링크 2종 발급)
+- 로컬 체험단: https://sagelab.kr/local-seeding/ (해외 현지 실사용자 시딩·캠퍼스·커뮤니티 행사 협찬 — 브랜드 의뢰서·체험단 신청서)
 - 개인정보처리방침: https://sagelab.kr/privacy/
 
 ## 신청 · 문의 폼
 - 해외 바이어·역직구 문의: https://sagelab.kr/#buyer-form · https://sagelab.kr/kbeauty/#buyer-form
 - 브랜드 입점 신청: https://sagelab.kr/#brand-form · https://sagelab.kr/kbeauty/#brand-form
 - 레퍼럴 파트너 신청: https://sagelab.kr/partner/#partner-form — 제출 즉시 접수번호 기반 파트너 코드(`SL-...`)와 전용 링크 2종(`https://sagelab.kr/?ref=<CODE>#brand-form` · `https://sagelab.kr/?ref=<CODE>#buyer-form`)이 발급됩니다.
+- 로컬 체험단 브랜드 의뢰: https://sagelab.kr/local-seeding/#brand-form — 유형 `세이지랩-로컬체험단-브랜드의뢰` (브랜드명·담당자·이메일·제품군·희망 국가·방식·문의 내용)
+- 로컬 체험단 체험단 신청: https://sagelab.kr/local-seeding/#member-form — 유형 `세이지랩-로컬체험단-참여신청` (이름·닉네임·이메일·거주 국가·도시·관심 분야·SNS 링크)
 - 추천 코드 자동 귀속: `?ref=<CODE>` 로 들어오면 어떤 페이지에서든 30일간 코드가 보관되어 모든 신청 폼에 `추천인 코드` 로 자동 전송됩니다.
 - 폼 접수는 공용 Google Apps Script(`homepage-intake`)의 `sagelab` 사이트 키로 전송되며, 접수 즉시 접수번호(SL-2026-XXXX)가 발급됩니다.
 - 이메일 문의: info@sagelab.kr
+
+## 로컬 체험단 (https://sagelab.kr/local-seeding/)
+- 해외 현지 실사용자·SNS 활동자에게 제품을 시딩하고, 해외 대학·커뮤니티 행사 협찬과 한국어 피드백 리포트까지 제공하는 프로그램입니다.
+- 두 가지 방식: A 현지 시딩(온라인) · B 캠퍼스·커뮤니티 행사 협찬(오프라인)
+- 페이지의 세계지도(국가별 인원·대표 체험단 프로필)는 화면 구성용 예시 데이터이며, 실제 운영 인원은 모집·검수 현황에 따라 수시 업데이트됩니다.
+- 브랜드 의뢰서(#brand-form) · 체험단 신청서(#member-form) · 문의 info@sagelab.kr
 
 ## 세이지랩 K-뷰티 도매 카탈로그 (https://sagelab.kr/kbeauty/)
 - 올리브영 미입점 인디·중소 K-뷰티 브랜드와 CGMP·ISO22716 제조사를 해외 소매숍·틱톡샵/아마존 셀러·로컬 총판에 무재고·선금(T/T·L/C) 구조로 직결하는 B2B 도매 카탈로그입니다.

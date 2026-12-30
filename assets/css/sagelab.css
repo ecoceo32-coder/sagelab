@@ -971,3 +971,43 @@ body {
     width: 100%;
   }
 }
+
+/* ---------- header: 8개 메뉴(로컬 체험단 포함) 대응 — 1120px 이하에서는 햄버거 메뉴로 접는다 ---------- */
+@media (max-width: 1120px) {
+  .sl-page .nav-toggle {
+    display: inline-flex;
+  }
+  .sl-page #primaryNav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    margin: 0;
+    padding: 10px 20px 22px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 12px 24px rgba(16, 30, 57, 0.10);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  body.sl-page.nav-open #primaryNav {
+    display: flex;
+  }
+  .sl-page #primaryNav a {
+    padding: 15px 2px;
+    border-bottom: 1px solid var(--line);
+    border-left: 0;
+    font-size: 16px;
+  }
+  .sl-page #primaryNav a:hover {
+    border-bottom-color: var(--line);
+  }
+  .sl-page .header__inner {
+    gap: 12px;
+  }
+  .sl-page .header__actions {
+    margin-left: auto;
+  }
+}
