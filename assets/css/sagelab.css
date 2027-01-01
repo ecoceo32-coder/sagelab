@@ -35,12 +35,6 @@ body {
 }
 
 /* ---------- shared chrome re-theme ---------- */
-.utility {
-  background: #F1F3EA;
-}
-.utility__family a {
-  text-decoration-color: #B6C2B2;
-}
 .site-header.is-scrolled {
   box-shadow: 0 2px 10px rgba(31, 51, 41, 0.07);
 }
@@ -49,14 +43,6 @@ body {
 }
 .footer-brand .brand__logo {
   height: 44px;
-}
-.footer-brand .sl-family-line {
-  margin-top: 18px;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  color: rgba(255, 255, 255, 0.55);
-  text-transform: uppercase;
 }
 .site-footer {
   color: rgba(226, 233, 224, 0.72);

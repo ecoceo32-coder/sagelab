@@ -111,41 +111,6 @@ button {
   top: 12px;
 }
 
-/* ---------- utility bar ---------- */
-.utility {
-  background: #F4F6F8;
-  border-bottom: 1px solid var(--line);
-  color: var(--text-2);
-  font-size: 12.5px;
-  letter-spacing: 0.01em;
-}
-.utility__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 36px;
-  padding: 6px 0;
-}
-.utility__tag {
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-.utility__family {
-  color: var(--muted);
-}
-.utility__family a {
-  color: var(--ink);
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: #B9C3D0;
-  text-underline-offset: 3px;
-}
-.utility__family a:hover {
-  color: var(--orange-text);
-  text-decoration-color: var(--orange-text);
-}
-
 /* ---------- header ---------- */
 .site-header {
   position: sticky;
@@ -1966,12 +1931,6 @@ body.nav-open .nav-toggle span:nth-child(3) {
 @media (max-width: 760px) {
   .section {
     padding: 64px 0;
-  }
-  .utility__family {
-    display: none;
-  }
-  .utility__inner {
-    justify-content: flex-start;
   }
   /* board becomes stacked cards */
   .board-head {
