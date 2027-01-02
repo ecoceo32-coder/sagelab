@@ -67,6 +67,8 @@
 - 확인 메일 문구·관리자 알림은 Apps Script `SITES.sagelab` 설정을 따릅니다.
 - 폼 제출이 어려우면 `info@sagelab.kr`로 문의하도록 안내합니다.
 - 추천인 코드 자동 귀속(2026-12-27): `assets/js/referral.js` 가 전 페이지에서 `?ref=<CODE>` 를 읽어 `localStorage sl_ref_code_v1` 에 **30일** 보관한다(이미 유효한 코드가 있으면 첫 코드 유지). 메인·kbeauty·스토어프론트 3곳의 모든 신청 폼(`#buyerForm`·`#brandForm`·`#rfqForm`)과 `/partner/` 폼은 숨김 `input[name="referral_code"]`(`data-label="추천인 코드"`)로 자동 전송하며, 화면에는 추천인 입력칸·배지를 보여 주지 않는다. 파트너 전용 링크: `https://sagelab.kr/?ref=<CODE>#brand-form` · `https://sagelab.kr/?ref=<CODE>#buyer-form`.
+- 파트너 ?ref= 유입 클릭 집계(2027-01-02): 전 페이지(27개 HTML) `</body>` 직전에 `https://ecoceo32-coder.github.io/partner-portal/ref_tracker.js`(`data-site="sagelab"`) 한 줄. `?ref=<CODE>`(파트너 코드 · 대시보드 초대 코드 `SL-XXXXXX`)를 30일 `pp_ref`(localStorage+쿠키)에 저장하고 Supabase `record_ref_click` RPC로 클릭을 기록한다(공개 publishable 키만 사용). 폼 전달은 위 `referral.js`가 담당.
+
 
 ## 도메인 연결 (sagelab.kr)
 
