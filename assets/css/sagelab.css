@@ -635,9 +635,10 @@ body {
 .article-body .editorial-figure {
   margin-top: 26px;
 }
-/* 화면 예시처럼 잘라내면 안 되는 이미지는 16:10 crop 대신 원본 비율 그대로 보여 줍니다 */
+/* 화면 예시처럼 잘라내면 안 되는 이미지는 16:10 crop 대신 원본 비율(1200×720 = 5:3) 그대로 보여 줍니다.
+   비율을 CSS에 못 박아 lazy 로딩 전에도 같은 높이를 잡아 두어 레이아웃이 밀리지 않게 합니다. */
 .article-body .editorial-figure--screen img {
-  aspect-ratio: auto;
+  aspect-ratio: 5 / 3;
   height: auto;
   object-fit: contain;
 }
