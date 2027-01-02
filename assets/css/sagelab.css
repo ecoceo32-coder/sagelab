@@ -642,6 +642,18 @@ body {
   height: auto;
   object-fit: contain;
 }
+/* 정산 예시 카드처럼 세로 9:16 모바일 컷은 본문 폭 안에서 가운데 정렬(최대 400px)하고,
+   비율을 CSS에 고정해 lazy 로딩 전에도 높이를 예약합니다(레이아웃 밀림 0). */
+.article-body .editorial-figure--card {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.article-body .editorial-figure--card img {
+  aspect-ratio: 9 / 16;
+  height: auto;
+  object-fit: contain;
+}
 .ref-callout {
   margin-top: 24px;
   padding: 28px 28px 24px;
@@ -802,6 +814,78 @@ body {
   letter-spacing: 0.08em;
   color: var(--orange-text);
 }
+/* ② 파트너 수익 구조 · 정산 예시 카드 — 데스크톱 좌우 2단, 모바일 1단 중앙 정렬 */
+.pt-example {
+  padding: 30px 0 10px;
+}
+.pt-example__inner {
+  max-width: 1020px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+  gap: 40px;
+  align-items: center;
+}
+.pt-example__title {
+  margin-top: 12px;
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 700;
+  line-height: 1.36;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.pt-example__list {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+.pt-example__list li {
+  padding: 13px 16px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.pt-example__list strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--sage-deep);
+}
+.pt-example__note {
+  margin-top: 16px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.pt-example__figure {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+.pt-example__figure img {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--bg-soft-2);
+  box-shadow: 0 10px 30px rgba(31, 51, 41, 0.10);
+}
+.pt-example__figure figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+}
 .pt-apply {
   padding: 24px 0 72px;
   scroll-margin-top: 100px;
@@ -943,9 +1027,26 @@ body {
   color: #191600;
 }
 
+@media (max-width: 860px) {
+  .pt-example__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+}
+
 @media (max-width: 560px) {
   .pt-top {
     padding: 36px 0 6px;
+  }
+  .pt-example {
+    padding: 22px 0 6px;
+  }
+  .pt-example__list li {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+  .pt-example__note {
+    font-size: 13px;
   }
   .pt-guide li {
     font-size: 14px;
